@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá! Eu sou a Micaelly 👋
 
-<!--
-**MicaCusma/MicaCusma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedora em formação  
+📊 Interesse em Dados, Analytics e Desenvolvimento Backend  
+📚 Estudando Python, SQL e análise de dados  
+🚀 Construindo projetos para resolver problemas reais
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- SQL
+- JavaScript / TypeScript
+- React Native
+- Git e GitHub
+
+## Projetos
+
+- Sistema de controle de estoque
+- Projetos de análise de dados
+- Consultas e modelagem de banco de dados
+
+## Contato
+
+[LinkedIn](SEU_LINK)
