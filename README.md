@@ -21,4 +21,4 @@
 
 ## Contato
 
-[LinkedIn](SEU_LINK)
+[LinkedIn](www.linkedin.com/in/micaelly-cusma)
